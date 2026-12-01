@@ -10,7 +10,7 @@ def check(root: TreeNode | None, low: int | float, high: int | float) -> bool:
 
 
 def isValidBST(root: TreeNode)->bool:
-    # -1e9 <= node.val <= 1e9
+    
     int_low = float('-inf')
     int_high = float('inf')
 
